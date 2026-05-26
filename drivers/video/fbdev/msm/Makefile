@@ -83,3 +83,7 @@ obj-$(CONFIG_FB_MSM_MDSS) += mdss_fb.o mdss_util.o
 obj-$(CONFIG_COMPAT) += mdss_compat_utils.o
 
 obj-$(CONFIG_FB_MSM_MDSS_KCAL_CTRL) += mdss_mdp_kcal_ctrl.o
+
+ccflags-y += -Wno-error=strict-prototypes
+ccflags-y += -Wno-strict-prototypes
+ccflags-y += -Wno-unused-but-set-variable
